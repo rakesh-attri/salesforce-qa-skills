@@ -1,0 +1,9 @@
+{
+  "name": "salesforce-automation-qa",
+  "description": "UI test automation for Salesforce Lightning with Playwright and Selenium: locators for LWC/Aura and shadow DOM, auth, test data, and flakiness fixes.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Rakesh Sharma"
+  },
+  "keywords": ["salesforce", "qa", "automation", "playwright", "selenium", "lwc", "aura", "shadow-dom", "page-object"]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "salesforce-qa-skills",
+  "description": "Claude Code skills for Salesforce QA: functional testing across clouds, Agentforce agent testing, and UI test automation.",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Rakesh Sharma"
+  },
+  "plugins": [
+    {
+      "name": "salesforce-qa",
+      "source": "./plugins/salesforce-qa",
+      "description": "Functional and security test design for Salesforce orgs: admin/security model, Sales Cloud, Service Cloud, and Revenue Cloud (CPQ / RLM).",
+      "category": "testing",
+      "tags": ["salesforce", "qa", "test-design", "sales-cloud", "service-cloud", "cpq"]
+    },
+    {
+      "name": "salesforce-agentforce-qa",
+      "source": "./plugins/salesforce-agentforce-qa",
+      "description": "Testing Agentforce agents: topics, instructions, actions, guardrails, utterance design, and Testing Center / CLI test specs.",
+      "category": "testing",
+      "tags": ["salesforce", "agentforce", "ai-agents", "qa", "testing-center"]
+    },
+    {
+      "name": "salesforce-automation-qa",
+      "source": "./plugins/salesforce-automation-qa",
+      "description": "UI test automation for Salesforce Lightning with Playwright and Selenium: locators for LWC/Aura and shadow DOM, auth, test data, and flakiness fixes.",
+      "category": "testing",
+      "tags": ["salesforce", "automation", "playwright", "selenium", "lwc"]
+    }
+  ]
+}

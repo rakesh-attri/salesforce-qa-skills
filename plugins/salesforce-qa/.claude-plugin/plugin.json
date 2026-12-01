@@ -1,0 +1,9 @@
+{
+  "name": "salesforce-qa",
+  "description": "Functional and security test design for Salesforce orgs: admin/security model, Sales Cloud, Service Cloud, and Revenue Cloud (CPQ / RLM).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Rakesh Sharma"
+  },
+  "keywords": ["salesforce", "qa", "testing", "test-cases", "security", "sales-cloud", "service-cloud", "revenue-cloud", "cpq"]
+}

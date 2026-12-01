@@ -1,0 +1,9 @@
+{
+  "name": "salesforce-agentforce-qa",
+  "description": "Testing Agentforce agents: topics, instructions, actions, guardrails, utterance design, and Testing Center / CLI test specs.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Rakesh Sharma"
+  },
+  "keywords": ["salesforce", "agentforce", "ai-agents", "qa", "testing", "testing-center", "sf-cli", "utterances"]
+}
