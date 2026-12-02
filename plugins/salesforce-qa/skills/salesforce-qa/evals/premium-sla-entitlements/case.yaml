@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: premium-sla-entitlements
+expected_outcome: |
+  A UAT test plan and test case table for entitlements/milestones via Email-to-Case, with business-hours and holiday boundary cases whose target times are computed explicitly, milestone completion and violation cases, entitlement-flow cases, and flags for org-specific behaviour to confirm.

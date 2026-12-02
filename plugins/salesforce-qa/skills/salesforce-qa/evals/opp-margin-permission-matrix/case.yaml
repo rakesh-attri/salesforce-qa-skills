@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: opp-margin-permission-matrix
+expected_outcome: |
+  A permission matrix (persona x object x CRUD x the two new fields) plus a test case table in the standard columns, with negative FLS tests across UI, reports, list views and API, and record-access tests for Private OWD.

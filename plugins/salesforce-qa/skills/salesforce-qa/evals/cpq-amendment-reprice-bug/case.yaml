@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cpq-amendment-reprice-bug
+expected_outcome: |
+  A complete defect report in the standard template (environment with CPQ version placeholder, persona, severity vs priority, steps, expected vs actual with numbers, suspected area such as price rules or amendment pricing settings) plus a regression test case table covering amendments, renewals and proration, flagging behaviour that depends on CPQ settings.
