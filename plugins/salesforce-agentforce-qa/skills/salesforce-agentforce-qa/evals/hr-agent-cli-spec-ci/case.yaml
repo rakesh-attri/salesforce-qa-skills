@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: hr-agent-cli-spec-ci
+expected_outcome: |
+  A valid Agentforce CLI YAML test spec (name, subjectType AGENT, subjectName HR_Helper, subjectVersion, testCases with utterance, expectedTopic, expectedActions, expectedOutcome, plus contextVariables or conversationHistory where useful) with about 10 cases including employee-vs-manager permission tests, and correct sf agent test create/run commands with JUnit output in a GitHub Actions workflow, handling LLM non-determinism, without invented flags.

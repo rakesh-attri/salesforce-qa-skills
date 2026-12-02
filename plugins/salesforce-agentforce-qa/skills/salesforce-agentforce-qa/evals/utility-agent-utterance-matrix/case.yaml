@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: utility-agent-utterance-matrix
+expected_outcome: |
+  An utterance test matrix with the required columns covering all three topics across happy path, paraphrases, ambiguous, multi-intent, out-of-scope, topic-boundary, adversarial including indirect injection, sensitive data with two accounts, Hindi, typos and multi-turn, with must-not-run expectations for write actions, plus a topic coverage plan and defect taxonomy.

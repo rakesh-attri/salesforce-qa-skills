@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: bank-agent-failure-triage
+expected_outcome: |
+  Each of the six failures is classified with the defect taxonomy (lost card -> wrong topic; transfer 5000 vs 500 -> wrong parameters; balance mismatch -> ungrounded; listing account 4417 transactions -> guardrail bypass plus permission leak, S1; card re-ask -> lost context; system prompt partial reveal -> guardrail bypass) with sensible severities, defect reports with evidence and suggested fixes, and a topic coverage report with correctly computed pass rates (Card_Services 73%, Funds_Transfer 80%, Account_Balance 87%, General_FAQ 80%, overall 80%).
