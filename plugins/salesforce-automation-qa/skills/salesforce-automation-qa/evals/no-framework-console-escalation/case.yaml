@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: no-framework-console-escalation
+expected_outcome: |
+  Because no framework or language is stated, the response asks which framework and language to use (and whether there is an existing project to match) before writing test code, instead of guessing.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: selenium-flaky-test-fix
+expected_outcome: |
+  A rewritten Selenium Java test and page object that remove Thread.sleep in favour of explicit waits, replace absolute XPath and generated IDs with label/role/data attribute locators scoped to the modal, use getShadowRoot for the custom LWC, log in via session (frontdoor) with secrets from env instead of hardcoded password, create/clean data via API, and explain each flakiness cause.

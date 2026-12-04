@@ -1,0 +1,69 @@
+# GitHub Actions: Playwright E2E against a Salesforce org (sandbox or scratch org).
+# Secrets (Settings -> Secrets and variables -> Actions):
+#   SF_CLIENT_ID   - consumer key of the connected app / external client app (JWT, pre-authorized for the test user)
+#   SF_JWT_KEY     - private key (PEM) matching the app's certificate
+#   SF_USERNAME    - integration test user
+#   SF_LOGIN_URL   - https://test.salesforce.com, https://login.salesforce.com, or your My Domain login URL
+name: salesforce-e2e
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: salesforce-e2e-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: |
+          npm ci
+          npm install --global @salesforce/cli
+          npx playwright install --with-deps chromium
+
+      - name: Authenticate to Salesforce (JWT)
+        env:
+          SF_JWT_KEY: ${{ secrets.SF_JWT_KEY }}
+        run: |
+          printf '%s' "$SF_JWT_KEY" > "$RUNNER_TEMP/server.key"
+          sf org login jwt --client-id "${{ secrets.SF_CLIENT_ID }}" --jwt-key-file "$RUNNER_TEMP/server.key" \
+            --username "${{ secrets.SF_USERNAME }}" --instance-url "${{ secrets.SF_LOGIN_URL }}" --alias e2e
+          rm -f "$RUNNER_TEMP/server.key"
+
+      # Optional: per-run scratch org instead of a shared sandbox (needs a Dev Hub auth step first)
+      # - run: |
+      #     sf org create scratch --definition-file config/project-scratch-def.json --alias e2e --duration-days 1 --target-dev-hub DevHub --wait 15
+      #     sf project deploy start --target-org e2e
+
+      - name: Run Playwright tests
+        env:
+          SF_TARGET_ORG: e2e   # fixtures.ts reads the session via `sf org display --json`; token never echoed
+          CI: 'true'
+        run: |
+          export SF_INSTANCE_URL="$(sf org display --target-org e2e --json | jq -r .result.instanceUrl)"
+          npx playwright test
+
+      - name: Upload report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            results/
+          retention-days: 14
+
+      # - name: Delete scratch org
+      #   if: always()
+      #   run: sf org delete scratch --target-org e2e --no-prompt

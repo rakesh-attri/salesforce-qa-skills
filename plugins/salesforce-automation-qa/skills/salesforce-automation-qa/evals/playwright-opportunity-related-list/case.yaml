@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: playwright-opportunity-related-list
+expected_outcome: |
+  Playwright TypeScript page objects and a test that creates Account and Campaign via REST API, logs in via session/storageState, creates the Opportunity through the related-list New action using role/label locators scoped to the modal, waits on conditions (no waitForTimeout), asserts via UI and API, and cleans up all records.
