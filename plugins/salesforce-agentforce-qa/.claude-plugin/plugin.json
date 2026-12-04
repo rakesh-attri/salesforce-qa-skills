@@ -5,5 +5,17 @@
   "author": {
     "name": "Rakesh Sharma"
   },
-  "keywords": ["salesforce", "agentforce", "ai-agents", "qa", "testing", "testing-center", "sf-cli", "utterances"]
+  "homepage": "https://github.com/rakesh-attri/salesforce-qa-skills/tree/main/plugins/salesforce-agentforce-qa",
+  "repository": "https://github.com/rakesh-attri/salesforce-qa-skills",
+  "license": "MIT",
+  "keywords": [
+    "salesforce",
+    "agentforce",
+    "ai-agents",
+    "qa",
+    "testing",
+    "testing-center",
+    "sf-cli",
+    "utterances"
+  ]
 }

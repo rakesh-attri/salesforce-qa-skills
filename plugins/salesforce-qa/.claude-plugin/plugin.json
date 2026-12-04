@@ -5,5 +5,18 @@
   "author": {
     "name": "Rakesh Sharma"
   },
-  "keywords": ["salesforce", "qa", "testing", "test-cases", "security", "sales-cloud", "service-cloud", "revenue-cloud", "cpq"]
+  "homepage": "https://github.com/rakesh-attri/salesforce-qa-skills/tree/main/plugins/salesforce-qa",
+  "repository": "https://github.com/rakesh-attri/salesforce-qa-skills",
+  "license": "MIT",
+  "keywords": [
+    "salesforce",
+    "qa",
+    "testing",
+    "test-cases",
+    "security",
+    "sales-cloud",
+    "service-cloud",
+    "revenue-cloud",
+    "cpq"
+  ]
 }

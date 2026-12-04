@@ -16,10 +16,10 @@ You need Claude Code with plugin support.
 
 ### 1. Add the marketplace
 
-From a GitHub repository (replace `<github-owner>` with the account or org that hosts this repo):
+From GitHub:
 
 ```
-/plugin marketplace add <github-owner>/salesforce-qa-skills
+/plugin marketplace add rakesh-attri/salesforce-qa-skills
 ```
 
 Or from a local clone:
@@ -39,7 +39,7 @@ Or from a local clone:
 The same steps work from your shell:
 
 ```bash
-claude plugin marketplace add <github-owner>/salesforce-qa-skills
+claude plugin marketplace add rakesh-attri/salesforce-qa-skills
 claude plugin install salesforce-qa@salesforce-qa-skills
 claude plugin list
 ```

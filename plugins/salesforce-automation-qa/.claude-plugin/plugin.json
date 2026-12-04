@@ -5,5 +5,18 @@
   "author": {
     "name": "Rakesh Sharma"
   },
-  "keywords": ["salesforce", "qa", "automation", "playwright", "selenium", "lwc", "aura", "shadow-dom", "page-object"]
+  "homepage": "https://github.com/rakesh-attri/salesforce-qa-skills/tree/main/plugins/salesforce-automation-qa",
+  "repository": "https://github.com/rakesh-attri/salesforce-qa-skills",
+  "license": "MIT",
+  "keywords": [
+    "salesforce",
+    "qa",
+    "automation",
+    "playwright",
+    "selenium",
+    "lwc",
+    "aura",
+    "shadow-dom",
+    "page-object"
+  ]
 }
